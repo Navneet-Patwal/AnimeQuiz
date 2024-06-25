@@ -8,7 +8,7 @@ const animes ={
         "https://ogden_images.s3.amazonaws.com/www.lockhaven.com/images/2020/09/23170417/Spirited-poster-555x840.jpg",
         "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/91d74d277c6de34ca25bf85bb2aa6a8d.jpe",
         "https://m.media-amazon.com/images/M/MV5BYzJjMTYyMjQtZDI0My00ZjE2LTkyNGYtOTllNGQxNDMyZjE0XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg",
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN728ej8GWQRnt-6G3eFJLMN9ZMxrkg_UkCQ&s",
+        "https://www.classificationoffice.govt.nz/media/images/Princess_Mononoke.width-1200.jpg",
     ],
     C:[
         "https://m.media-amazon.com/images/M/MV5BMjVjZGU5ZTktYTZiNC00N2Q1LThiZjMtMDVmZDljN2I3ZWIwXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_.jpg",
