@@ -3,8 +3,8 @@ const que = [
       "question": "What type of main character do you prefer?",
       "img":"https://media.comicbook.com/2021/08/anime-big-three-naruto-1278992.jpeg?auto=webp",
       "OPTIONS": {
-        "A": "A brave pirate or adventurer.",
-        "B": "A dedicated ninja or warrior.",
+        "A": "A brave adventurer.",
+        "B": "A dedicated warrior.",
         "C": "A modern student with hidden powers.",
         "D": "A powerful mage or fantasy hero.",
         "E": "A survivor in a dystopian world."
@@ -23,9 +23,9 @@ const que = [
     },
     {
       "question": "What kind of adventure excites you?",
-      "img":"https://butwhytho.net/wp-content/uploads/2023/01/One-Piece-Odyssey-%E2%80%94-But-Why-Tho.jpg",
+      "img":"https://static1.srcdn.com/wordpress/wp-content/uploads/2024/05/mushoku-tensei-begaritt-continent.jpg",
       "OPTIONS": {
-        "A": "Exploring uncharted territories and finding treasure.",
+        "A": "Exploring uncharted territories.",
         "B": "Engaging in epic battles and training to become stronger.",
         "C": "Discovering supernatural powers in everyday life.",
         "D": "Embarking on quests filled with magic and wonder.",
@@ -56,11 +56,11 @@ const que = [
     },
     {
       "question": "Which kind of side characters do you enjoy the most?",
-      "img":"https://storage.googleapis.com/cdn.vcgamers.com/news/wp-content/uploads/2024/02/karakter-anime-perempuan-terpopuler-animetrending.jpg",
+      "img":"https://static1.colliderimages.com/wordpress/wp-content/uploads/2022/06/Gojo-Itachi-Whitebeard-Levi.jpg",
       "OPTIONS": {
-        "A": "Diverse crew members or fellow adventurers.",
+        "A": "Diverse team members or fellow adventurers.",
         "B": "Loyal comrades and fierce rivals.",
-        "C": "Friends and classmates with unique quirks.",
+        "C": "Friends and classmates with unique powers.",
         "D": "Magical beings and fantasy creatures.",
         "E": "Survivors, rebels, and unexpected allies."
       }
