@@ -67,7 +67,7 @@ const que = [
     },
     {
       "question": "What kind of animation style do you prefer?",
-      "img":"https://thumbs.dreamstime.com/b/shibuya-shopping-center-day-d-anime-background-illustration-302248610.jpg",
+      "img":"https://gaijinpot.scdn3.secure.raxcdn.com/app/uploads/sites/4/2018/09/featuredkiminonawa.jpg",
       "OPTIONS": {
         "A": "Bright and colorful with detailed environments.",
         "B": "Rich and dynamic with a touch of tradition.",
