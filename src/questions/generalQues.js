@@ -155,7 +155,7 @@ const que = [
     },
     {
       "question": "Which type of character development do you enjoy?",
-      "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2BwA-aqkVW2IdY-eP5xv8cgEThcmGiFWLvg&s",
+      "img":"https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/05/featured-vinland-saga-things-about-thorfinn.jpg",
       "OPTIONS": {
         "A": "Growth through adventure and discovery.",
         "B": "Becoming stronger and facing great challenges.",
