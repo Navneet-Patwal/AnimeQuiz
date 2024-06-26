@@ -67,7 +67,7 @@ const que = [
     },
     {
       "question": "What kind of animation style do you prefer?",
-      "img":"https://gaijinpot.scdn3.secure.raxcdn.com/app/uploads/sites/4/2018/09/featuredkiminonawa.jpg",
+      "img":"https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/01/best-anime-of-all-time-game-rant-s-official-best-anime-ranking.jpg",
       "OPTIONS": {
         "A": "Bright and colorful with detailed environments.",
         "B": "Rich and dynamic with a touch of tradition.",
