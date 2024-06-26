@@ -15,6 +15,7 @@ const animes ={
     ]
     ,
     B :[
+
         "https://naruto-official.com/common/ogp/NTOS_OG-main.png",
         "https://fictionhorizon.com/wp-content/uploads/2021/07/25-Best-Attack-on-Titan-Episodes-RANKED-00.jpg",
         "https://staticg.sportskeeda.com/editor/2023/01/edd25-16737314765060-1920.jpg?w=640",
@@ -23,7 +24,11 @@ const animes ={
         "https://resizing.flixster.com/YHNc5rI89r5nWyjrg0tuFQSsxsM=/fit-in/1152x864/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185776_b_h9_ae.jpg",
         "https://m.media-amazon.com/images/S/pv-target-images/cc6652f5808536c9b16791a336b57ce9406a9daa73ae64ae44861a17cb443c5c.jpg",
         "https://rare-gallery.com/uploads/posts/1017475-illustration-anime-red-Hellsing-Alucard-Valentines-Day-poster-brand-computer-wallpaper-font-album-cover.jpg",
-        "https://c4.wallpaperflare.com/wallpaper/614/530/362/berserk-guts-wallpaper-preview.jpg"
+        "https://c4.wallpaperflare.com/wallpaper/614/530/362/berserk-guts-wallpaper-preview.jpg",
+        "https://ogden_images.s3.amazonaws.com/www.lockhaven.com/images/2020/09/23170417/Spirited-poster-555x840.jpg",
+        "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/91d74d277c6de34ca25bf85bb2aa6a8d.jpe",
+        "https://m.media-amazon.com/images/M/MV5BYzJjMTYyMjQtZDI0My00ZjE2LTkyNGYtOTllNGQxNDMyZjE0XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg",
+        "https://www.classificationoffice.govt.nz/media/images/Princess_Mononoke.width-1200.jpg",
     ],
     C:[
         "https://m.media-amazon.com/images/M/MV5BMjVjZGU5ZTktYTZiNC00N2Q1LThiZjMtMDVmZDljN2I3ZWIwXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_.jpg",
