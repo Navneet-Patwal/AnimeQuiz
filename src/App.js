@@ -69,10 +69,9 @@ function App() {
                             <br/>
                             </>
                         ))
-                        
-
                     
                    }
+                    <button onClick={() => window.location.reload()}>Retake Quiz</button>
                 </div>
             )}
         </div>
