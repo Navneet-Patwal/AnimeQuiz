@@ -198,6 +198,17 @@ const que = [
       }
     },
     {
+      "question":"What type of villains do you find most compelling?",
+      "img":"https://i0.wp.com/animegalaxyofficial.com/wp-content/uploads/2021/11/png_20211128_195051_0000.png?fit=1920%2C1080&ssl=1",
+      "OPTIONS":{
+        "A":"Rogue adventurers.",
+        "B":"Legendary warriors.",
+        "C":"Every day people with secrets.",
+        "D":"Magical creature and dark sorcerers.",
+        "E":"Dictators or AI lords."
+      }
+    },
+    {
       "question": "Which kind of ending do you prefer?",
       "img":"https://static1.cbrimages.com/wordpress/wp-content/uploads/2022/10/The-Most-Satisfying-Anime-Endings-Of-All-Time.jpg",
       "OPTIONS": {
