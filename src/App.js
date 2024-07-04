@@ -46,7 +46,7 @@ function App() {
         return (
           <div className="share-buttons">
             <a href={twitterShare}  target="_blank" rel="noopener noreferrer">
-              <i className='bi bi-twitter-x rounded-circle bg-dark text-white '></i>
+              <i className='bi bi-twitter-x text-dark '></i>
             </a>
             <a href={facebookShare} target="_blank" rel="noopener noreferrer">
               <i className='bi bi-facebook text-primary'></i>
@@ -91,6 +91,7 @@ function App() {
                         ))
                     
                    }
+                   <h3>Share with your Friends :</h3>
                    {shareResult()}
                     <button onClick={() => window.location.reload()}>Retake Quiz</button>
                 </div>
