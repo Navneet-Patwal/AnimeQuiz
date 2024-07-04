@@ -1,0 +1,94 @@
+/* Base styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    
+  }
+  
+  /* Quiz Container */
+  .quiz-container {
+    max-width: 100%;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  /* Question Text */
+  .quiz-container h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  /* Options List */
+  .quiz-container form {
+    text-align: left;
+  }
+  
+  .quiz-container div {
+    margin: 10px 0;
+  }
+  
+  .quiz-container input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #4caf50; /* Change the radio button color */
+  }
+  
+  .quiz-container label {
+    font-size: 1.1em;
+    cursor: pointer;
+  }
+  
+  /* Button */
+  .quiz-container button {
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .quiz-container button:hover {
+    background-color: #45a049;
+  }
+  
+  /* Result Display */
+  .result {
+    font-size: 1.5em;
+    color: #4caf50;
+    margin-top: 20px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 600px) {
+    .quiz-container {
+      padding: 15px;
+      margin: 20px auto;
+    }
+  
+    .quiz-container h2 {
+      font-size: 1.2em;
+    }
+  
+    .quiz-container label {
+      font-size: 1em;
+    }
+  
+    .quiz-container button {
+      padding: 10px 15px;
+      font-size: 0.9em;
+    }
+  
+    .result {
+      font-size: 1.2em;
+    }
+  }

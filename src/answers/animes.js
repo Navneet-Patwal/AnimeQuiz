@@ -25,10 +25,6 @@ const animes ={
         "https://m.media-amazon.com/images/S/pv-target-images/cc6652f5808536c9b16791a336b57ce9406a9daa73ae64ae44861a17cb443c5c.jpg",
         "https://rare-gallery.com/uploads/posts/1017475-illustration-anime-red-Hellsing-Alucard-Valentines-Day-poster-brand-computer-wallpaper-font-album-cover.jpg",
         "https://c4.wallpaperflare.com/wallpaper/614/530/362/berserk-guts-wallpaper-preview.jpg",
-        "https://ogden_images.s3.amazonaws.com/www.lockhaven.com/images/2020/09/23170417/Spirited-poster-555x840.jpg",
-        "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/91d74d277c6de34ca25bf85bb2aa6a8d.jpe",
-        "https://m.media-amazon.com/images/M/MV5BYzJjMTYyMjQtZDI0My00ZjE2LTkyNGYtOTllNGQxNDMyZjE0XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg",
-        "https://www.classificationoffice.govt.nz/media/images/Princess_Mononoke.width-1200.jpg",
     ],
     C:[
         "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP.1aJIChzNKz1vCt0xfrvHcwHaEo%26pid%3DApi&f=1&ipt=2b64357a4df5122c95904cec09c9a12b4d534b9ac21d2b1ba2017bca0cad626c&ipo=images",
