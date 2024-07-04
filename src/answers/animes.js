@@ -1,3 +1,4 @@
+
 const animes ={
     A:["https://www.guiltybit.com/wp-content/uploads/2022/07/manga-one-piece-1055-spoilers.webp",
         "https://m.media-amazon.com/images/S/pv-target-images/82aff91a387ad745a6480e2af852a3f950e86bb9c9663c5858ba57c3397cfe1e.jpg",
@@ -69,7 +70,8 @@ const animes ={
         "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.thedirect.com%2Fmedia%2Farticle_full%2Ffire-force-anime.jpg&f=1&nofb=1&ipt=9a680cd8f072951ffe5430fbeb8af7d8b6d779a92f55418315aeac029bcc2a31&ipo=images",
         "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.suwalls.com%2Fwallpapers%2Fanime%2Fc-c-in-code-geass-lelouch-of-the-rebellion-50363-2560x1440.jpg&f=1&nofb=1&ipt=59ef4a8d48d8ef6f336aca9f1dd96b31813665fdc09f40b37448f6d7f98ae6b0&ipo=images"
 
-    ]
+    ],
+    "F":["https://i.ibb.co/j5mGk0Y/Please-attempt-carefully.jpg"],
     
 
 }

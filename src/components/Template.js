@@ -22,7 +22,11 @@ function Template(props) {
         }
 
         const dominantCategory = Object.keys(categoryCounts).reduce((a, b) => categoryCounts[a] > categoryCounts[b] ? a : b);
+       
+        
+
         setAnime(dominantCategory);
+       
         setShowResult(true);
     };
 
@@ -76,19 +80,17 @@ function Template(props) {
                 </>
             ) : (
                 <div className="result">
-                   <h2>You have reincarnated into:</h2>
-                   {
+                   {anime === "F"?(<h2>Error.. Please Try Again!</h2>):(<h2>You have reincarnated into:</h2>)}
                     
-                        animes[anime].map((a,idx)=>(
-                            <>
-                            <img className="myimg" src={a} alt="this is it"/>
-                            <br/>
-                            </>
+                        {animes[anime].map((a,idx)=>(
+                            <img key={idx} className="myimg" src={a} alt="This is an Anime poster"/> 
                         ))
                     
                    }
-                   <h3>Share with your Friends :</h3>
+                   {anime==="F"?(""):(<>
+                    <h3>Share with your Friends :</h3>
                    {shareResult()}
+                   </>)}
                     <button onClick={() => window.location.reload()}>Retake Quiz</button>
                 </div>
             )}
