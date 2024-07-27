@@ -1,0 +1,15 @@
+.template{
+    max-width: 600px;
+    margin:0 auto;
+    background-color:#303841;
+}
+
+.template-button{
+    background-color:  #00ADB5;
+    margin-bottom: 2rem;
+}
+
+.quiz-heading{
+    margin-top: 1rem;
+    color: #EEEEEE;
+}

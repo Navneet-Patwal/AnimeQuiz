@@ -1,11 +1,11 @@
 
 const animes ={
-    A:["https://www.guiltybit.com/wp-content/uploads/2022/07/manga-one-piece-1055-spoilers.webp",
-        "https://m.media-amazon.com/images/S/pv-target-images/82aff91a387ad745a6480e2af852a3f950e86bb9c9663c5858ba57c3397cfe1e.jpg",
-        "https://m.media-amazon.com/images/S/pv-target-images/fcac176d36316f68b8aecb4450ab0200a845ef31d78329441345b13c350194fb.jpg",
-        "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=1200,height=675/catalog/crunchyroll/7c78baaa5633626d7b667ac67ddbd019.jpe",
-        "https://assets2.ignimgs.com/2016/03/11/dbz1280jpg-0d875e_160w.jpg?width=1280",
-        "https://m.media-amazon.com/images/S/pv-target-images/ea0275b4205b07294cb7b2ea3f702454331fa4e60ce03e58085399bdd6d1d524.jpg",
+    A:["/reincarnationAns/onepiece.webp",
+        "/reincarnationAns/fairytail.jpg",
+        "/reincarnationAns/hunter.jpg",
+        "/reincarnationAns/magi.avif",
+        "/reincarnationAns/dragonball.jpg",
+        "/reincarnationAns/jojo.jpg",
         "https://e1.pxfuel.com/desktop-wallpaper/41/341/desktop-wallpaper-bleach-anime-art-silk-poster-24x36inch-24x43inch-0587-from-wangzhi-hao8-12-05-bleach-poster.jpg",
         "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=1200,height=675/catalog/crunchyroll/0273e80242d80b0218f640e038269c18.jpeg",
         "https://www.gramedia.com/blog/content/images/2022/08/89a0af59ccf039dca1597786f494ea887a5663ca.png960w_540h_1e_1c_1f.jpg",
@@ -71,7 +71,7 @@ const animes ={
         "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.suwalls.com%2Fwallpapers%2Fanime%2Fc-c-in-code-geass-lelouch-of-the-rebellion-50363-2560x1440.jpg&f=1&nofb=1&ipt=59ef4a8d48d8ef6f336aca9f1dd96b31813665fdc09f40b37448f6d7f98ae6b0&ipo=images"
 
     ],
-    "F":["https://i.ibb.co/j5mGk0Y/Please-attempt-carefully.jpg"],
+    "F":["/error.jpg"],
     
 
 }

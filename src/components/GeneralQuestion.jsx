@@ -2,7 +2,7 @@ import React from 'react';
 function Question({ question, options, questionIndex, onOptionChange,img }) {
     return (
         <div className="question">
-          <img src={img} alt="This is an Anime poster"/>
+          <img className="img-fluid" src={img} alt="This is an Anime poster"/>
             <p>{question}</p>
             {Object.keys(options).map((key) => (
                 <label key={key}>

@@ -1,0 +1,19 @@
+.navbar{
+    background: #00ADB5;
+    color:#EEEEEE;
+    padding-top:0;
+    padding-bottom: 0;
+}
+.navbar-brand{
+    color:#EEEEEE !important;
+}
+
+.navbar-toggler{
+    color:#EEEEEE;
+    margin-bottom: 13px;
+    font-size: 1.5rem;
+}
+
+.nav-link{
+    color:#EEEEEE;
+}

@@ -1,0 +1,31 @@
+
+.home{
+    max-width: 600px;
+    background-color: #303841;
+    text-align: center;
+    margin-bottom: 2rem;
+    
+}
+.card{
+    background-color:#303841;
+    margin: 2rem auto;
+}
+
+
+.home-heading{
+    margin-top: 2rem;
+    color:#EEEEEE;
+}
+
+.card-title , .card-text{
+    color:#EEEEEE;
+}
+
+.btn{
+   color: #EEEEEE;
+   background-color: #00ADB5;
+}
+
+.anzu{
+    filter: drop-shadow(5px 5px 10px #000000);
+}
